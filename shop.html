@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop — Crafty Corner ✨</title>
+    <meta name="description"
+        content="Shop aesthetic notebooks, pastel pens, stickers, and DIY kits at Crafty Corner. Gen Z stationery for the creative soul." />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-logo">Crafty Corner ✨</div>
+        <div class="preloader-spinner"></div>
+    </div>
+
+    <!-- Page Transition Overlay -->
+    <div class="page-transition"></div>
+
+    <!-- Particles Background -->
+    <div class="particles-bg"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">✨ Crafty Corner</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html" class="active">Shop</a></li>
+            <li><a href="contact.html">About & Contact</a></li>
+        </ul>
+        <div style="display:flex;align-items:center;gap:0.8rem;">
+            <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+            <button class="menu-toggle" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════ Shop Section ═══════════ -->
+    <section class="shop-section">
+        <div class="section-header reveal">
+            <h1 class="section-title">🛍️ The Stationery Shop</h1>
+            <p class="section-subtitle">Browse our curated collection of aesthetic goodies</p>
+        </div>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar reveal">
+            <button class="filter-btn active" data-filter="all">✨ All</button>
+            <button class="filter-btn" data-filter="notebooks">📓 Aesthetic Notebooks</button>
+            <button class="filter-btn" data-filter="pens">🖊️ Pastel Pens</button>
+            <button class="filter-btn" data-filter="stickers">🌟 Stickers</button>
+            <button class="filter-btn" data-filter="diy">🎨 DIY Kits</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid">
+
+            <!-- ── Notebooks ── -->
+            <div class="product-card reveal" data-category="notebooks">
+                <div class="product-card-image">📓</div>
+                <span class="product-badge">Bestseller</span>
+                <div class="product-card-body">
+                    <h3 class="product-card-title">Dreamy Cloud Notebook</h3>
+                    <p class="product-card-desc">A5 ruled, pastel cloud cover, 200 pages of buttery-smooth paper.</p>
+                    <div class="product-card-footer">
+                        <span class="product-price">$12.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card reveal" data-category="notebooks">
+                <div class="product-card-image">📗</div>
+                <span class="product-badge">New</span>
+                <div class="product-card-body">
+                    <h3 class="product-card-title">Matcha Bullet Journal</h3>
+                    <p class="product-card-desc">Dotted grid, 180gsm pages, mint green faux leather cover.</p>
+                    <div class="product-card-footer">
+                        <span class="product-price">$15.49</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card reveal" data-category="notebooks">
+                <div class="product-card-image">📕</div>
+                <div class="product-card-body">
+                    <h3 class="product-card-title">Sunset Gradient Journal</h3>
+                    <p class="product-card-desc">B5 blank pages with ombré peach-to-lavender hardcover.</p>
+                    <div class="product-card-footer">
+                        <span class="product-price">$14.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── Pens ── -->
+            <div class="product-card reveal" data-category="pens">
+                <div class="product-card-image">🖊️</div>
+                <span class="product-badge">Popular</span>
+                <div class="product-card-body">
+                    <h3 class="product-card-title">Pastel Gel Pen Set</h3>
+                    <p class="product-card-desc">12 dreamy pastel gel pens with ultra-smooth 0.5mm tips.</p>
+                    <div class="product-card-footer">
+                        <span class="product-price">$8.49</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card reveal" data-category="pens">
+                <div class="product-card-image">🖍️</div>
+                <div class="product-card-body">
+                    <h3 class="product-card-title">Milky Highlighter Set</h3>
+                    <p class="product-card-desc">6 soft-tipped highlighters in milky pastel colours. No bleed!</p>
+                    <div class="product-card-footer">
+                        <span class="product-price">$6.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card reveal" data-category="pens">
+                <div class="product-card-image">✒️</div>
+                <span class="product-badge">New</span>
+                <div class="product-card-body">
+                    <h3 class="product-card-title">Dual-Tip Brush Pens</h3>
+                    <p class="product-card-desc">24 vibrant brush pens for lettering & illustration. Watercolour effect.
+                    </p>
+                    <div class="product-card-footer">
+                        <span class="product-price">$13.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── Stickers ── -->
+            <div class="product-card reveal" data-category="stickers">
+                <div class="product-card-image">✨</div>
+                <span class="product-badge">Limited</span>
+                <div class="product-card-body">
+                    <h3 class="product-card-title">Holographic Sticker Pack</h3>
+                    <p class="product-card-desc">50 holographic stickers. Perfect for journals, laptops & water bottles.
+                    </p>
+                    <div class="product-card-footer">
+                        <span class="product-price">$6.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card reveal" data-category="stickers">
+                <div class="product-card-image">🌸</div>
+                <div class="product-card-body">
+                    <h3 class="product-card-title">Sakura Washi Tape Set</h3>
+                    <p class="product-card-desc">8 rolls of cherry blossom washi tape. Repositionable & cute.</p>
+                    <div class="product-card-footer">
+                        <span class="product-price">$9.49</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card reveal" data-category="stickers">
+                <div class="product-card-image">🦋</div>
+                <span class="product-badge">Trending</span>
+                <div class="product-card-body">
+                    <h3 class="product-card-title">Cottagecore Deco Stickers</h3>
+                    <p class="product-card-desc">100-piece cottagecore sticker bundle. Butterflies, florals & mushrooms.
+                    </p>
+                    <div class="product-card-footer">
+                        <span class="product-price">$7.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── DIY Kits ── -->
+            <div class="product-card reveal" data-category="diy">
+                <div class="product-card-image">🎨</div>
+                <span class="product-badge">Popular</span>
+                <div class="product-card-body">
+                    <h3 class="product-card-title">DIY Scrapbook Kit</h3>
+                    <p class="product-card-desc">Everything for memory pages: 50+ stickers, paper, embellishments.</p>
+                    <div class="product-card-footer">
+                        <span class="product-price">$19.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card reveal" data-category="diy">
+                <div class="product-card-image">🧶</div>
+                <div class="product-card-body">
+                    <h3 class="product-card-title">Friendship Bracelet Kit</h3>
+                    <p class="product-card-desc">30 colours of embroidery thread, beads & instructions to make 10+
+                        bracelets.</p>
+                    <div class="product-card-footer">
+                        <span class="product-price">$11.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card reveal" data-category="diy">
+                <div class="product-card-image">🕯️</div>
+                <span class="product-badge">New</span>
+                <div class="product-card-body">
+                    <h3 class="product-card-title">Candle Making Kit</h3>
+                    <p class="product-card-desc">Soy wax, dried flowers, fragrances & moulds. Make 6 aesthetic candles.
+                    </p>
+                    <div class="product-card-footer">
+                        <span class="product-price">$22.99</span>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════ Footer ═══════════ -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>✨ Crafty Corner</h4>
+                <p style="color:var(--text-muted);font-size:0.9rem;margin-top:0.5rem;">
+                    Your go-to Gen Z stationery store. Making creativity aesthetic since 2024.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="contact.html">About & Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="shop.html">Notebooks</a>
+                <a href="shop.html">Pens</a>
+                <a href="shop.html">Stickers</a>
+                <a href="shop.html">DIY Kits</a>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <a href="#">Instagram</a>
+                <a href="#">TikTok</a>
+                <a href="#">Pinterest</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Crafty Corner. Made with 💜 and a lot of stickers.
+        </div>
+    </footer>
+
+    <!-- Cart Notification -->
+    <div class="cart-notification"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

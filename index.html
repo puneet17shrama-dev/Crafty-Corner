@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crafty Corner — Where Creativity Meets Aesthetic ✨</title>
+  <meta name="description" content="Crafty Corner is a Gen Z stationery & creative lifestyle store. Aesthetic notebooks, pastel pens, stickers, and DIY kits." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader">
+    <div class="preloader-logo">Crafty Corner ✨</div>
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <!-- Page Transition Overlay -->
+  <div class="page-transition"></div>
+
+  <!-- Particles Background -->
+  <div class="particles-bg"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo">✨ Crafty Corner</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="contact.html">About & Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:0.8rem;">
+      <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      <button class="menu-toggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════ Hero Section ═══════════ -->
+  <section class="hero" id="hero">
+    <!-- Floating Stationery Items -->
+    <div class="floating-items">
+      <span class="floating-item">📓</span>
+      <span class="floating-item">🖊️</span>
+      <span class="floating-item">🎨</span>
+      <span class="floating-item">✂️</span>
+      <span class="floating-item">📌</span>
+      <span class="floating-item">🖍️</span>
+      <span class="floating-item">📎</span>
+      <span class="floating-item">🗒️</span>
+      <span class="floating-item">🌈</span>
+      <span class="floating-item">✏️</span>
+    </div>
+
+    <div class="hero-content">
+      <h1 class="hero-title">Crafty Corner</h1>
+      <p class="hero-tagline">Where Creativity Meets Aesthetic ✨</p>
+      <div class="hero-buttons">
+        <a href="shop.html" class="btn btn-primary">🛍️ Shop Now</a>
+        <button class="btn btn-secondary" id="gravity-btn">🪄 Try Gravity!</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Featured Products ═══════════ -->
+  <section class="featured-section" id="featured">
+    <div class="section-header reveal">
+      <h2 class="section-title">✨ Featured Picks</h2>
+      <p class="section-subtitle">Our most-loved stationery, curated just for you</p>
+    </div>
+
+    <div class="products-grid">
+      <!-- Card 1 -->
+      <div class="product-card reveal">
+        <div class="product-card-image">📓</div>
+        <span class="product-badge">Bestseller</span>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Dreamy Cloud Notebook</h3>
+          <p class="product-card-desc">A5 ruled notebook with soft pastel cloud cover. 200 pages of buttery-smooth paper.</p>
+          <div class="product-card-footer">
+            <span class="product-price">$12.99</span>
+            <button class="btn-add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="product-card reveal">
+        <div class="product-card-image">🖊️</div>
+        <span class="product-badge">New</span>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Pastel Gel Pen Set</h3>
+          <p class="product-card-desc">12 dreamy pastel gel pens. Super smooth 0.5mm tip for perfect writing.</p>
+          <div class="product-card-footer">
+            <span class="product-price">$8.49</span>
+            <button class="btn-add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="product-card reveal">
+        <div class="product-card-image">🎨</div>
+        <span class="product-badge">Popular</span>
+        <div class="product-card-body">
+          <h3 class="product-card-title">DIY Scrapbook Kit</h3>
+          <p class="product-card-desc">Everything you need to create beautiful memory pages. 50+ stickers included.</p>
+          <div class="product-card-footer">
+            <span class="product-price">$19.99</span>
+            <button class="btn-add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="product-card reveal">
+        <div class="product-card-image">✨</div>
+        <span class="product-badge">Limited</span>
+        <div class="product-card-body">
+          <h3 class="product-card-title">Holographic Sticker Pack</h3>
+          <p class="product-card-desc">50-piece holographic sticker collection. Perfect for journals and laptops.</p>
+          <div class="product-card-footer">
+            <span class="product-price">$6.99</span>
+            <button class="btn-add-cart">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ Footer ═══════════ -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-col">
+        <h4>✨ Crafty Corner</h4>
+        <p style="color:var(--text-muted);font-size:0.9rem;margin-top:0.5rem;">
+          Your go-to Gen Z stationery store. Making creativity aesthetic since 2024.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">About & Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="shop.html">Notebooks</a>
+        <a href="shop.html">Pens</a>
+        <a href="shop.html">Stickers</a>
+        <a href="shop.html">DIY Kits</a>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <a href="#">Instagram</a>
+        <a href="#">TikTok</a>
+        <a href="#">Pinterest</a>
+        <a href="#">Twitter</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 Crafty Corner. Made with 💜 and a lot of stickers.
+    </div>
+  </footer>
+
+  <!-- Cart Notification -->
+  <div class="cart-notification"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

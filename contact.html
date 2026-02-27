@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About & Contact — Crafty Corner ✨</title>
+    <meta name="description"
+        content="Learn about Crafty Corner, the Gen Z creative stationery brand. Get in touch with us — we'd love to hear from you!" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-logo">Crafty Corner ✨</div>
+        <div class="preloader-spinner"></div>
+    </div>
+
+    <!-- Page Transition Overlay -->
+    <div class="page-transition"></div>
+
+    <!-- Particles Background -->
+    <div class="particles-bg"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">✨ Crafty Corner</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="contact.html" class="active">About & Contact</a></li>
+        </ul>
+        <div style="display:flex;align-items:center;gap:0.8rem;">
+            <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+            <button class="menu-toggle" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ═══════════ About Hero ═══════════ -->
+    <section class="about-hero">
+        <div class="hero-content">
+            <h1 class="hero-title">About Crafty Corner</h1>
+            <p class="hero-tagline">We believe every notebook deserves to be cute 💜</p>
+        </div>
+    </section>
+
+    <!-- ═══════════ About Section ═══════════ -->
+    <section class="about-section">
+        <p class="about-text reveal">
+            <strong>Crafty Corner</strong> was born from a simple idea: stationery should spark joy.
+            We're a Gen Z creative brand obsessed with aesthetic notebooks, dreamy pens, holographic stickers,
+            and everything in between. Whether you're journaling, studying, or crafting — we've got
+            the cutest supplies to fuel your creativity. 🌈
+        </p>
+        <p class="about-text reveal">
+            Founded by two best friends who bonded over bullet journals and Pinterest boards,
+            Crafty Corner is all about community, self-expression, and making everyday school & work
+            supplies feel ✨ extra ✨. We source eco-friendly materials and partner with independent
+            artists to bring you designs you won't find anywhere else.
+        </p>
+
+        <div class="about-features">
+            <div class="about-feature-card reveal">
+                <div class="about-feature-icon">🌿</div>
+                <h3 class="about-feature-title">Eco-Friendly</h3>
+                <p class="about-feature-desc">Sustainable materials & recyclable packaging. Good for the planet, cute
+                    for your desk.</p>
+            </div>
+            <div class="about-feature-card reveal">
+                <div class="about-feature-icon">🎨</div>
+                <h3 class="about-feature-title">Artist Collabs</h3>
+                <p class="about-feature-desc">We partner with indie artists to create exclusive designs you'll obsess
+                    over.</p>
+            </div>
+            <div class="about-feature-card reveal">
+                <div class="about-feature-icon">💜</div>
+                <h3 class="about-feature-title">Community First</h3>
+                <p class="about-feature-desc">Join 50K+ Crafty Creators sharing journal spreads, tips & unboxings.</p>
+            </div>
+            <div class="about-feature-card reveal">
+                <div class="about-feature-icon">📦</div>
+                <h3 class="about-feature-title">Fast Shipping</h3>
+                <p class="about-feature-desc">Free shipping on orders over $25. Most orders arrive in 3–5 business days.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════ Contact Section ═══════════ -->
+    <section class="contact-section" id="contact">
+        <div class="section-header reveal">
+            <h2 class="section-title">💌 Get in Touch</h2>
+            <p class="section-subtitle">Questions, collabs, or just want to say hi? We'd love to hear from you!</p>
+        </div>
+
+        <div class="contact-wrapper">
+            <!-- Contact Form -->
+            <form class="contact-form reveal" id="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="e.g. Luna Martinez" required />
+                    <div class="focus-line"></div>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="hello@example.com" required />
+                    <div class="focus-line"></div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+                    <div class="focus-line"></div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Tell us everything ✨" required></textarea>
+                    <div class="focus-line"></div>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">💌 Send
+                    Message</button>
+            </form>
+
+            <!-- Contact Info -->
+            <div class="contact-info reveal">
+                <div class="contact-info-card">
+                    <h3>📍 Our HQ</h3>
+                    <p>123 Aesthetic Avenue, Creative District<br />Los Angeles, CA 90001</p>
+                </div>
+                <div class="contact-info-card">
+                    <h3>📧 Email Us</h3>
+                    <p>hello@craftycorner.shop<br />collabs@craftycorner.shop</p>
+                </div>
+                <div class="contact-info-card">
+                    <h3>🕐 Hours</h3>
+                    <p>Mon – Fri: 9 AM – 6 PM PST<br />Sat – Sun: 10 AM – 4 PM PST</p>
+                </div>
+                <div class="contact-info-card">
+                    <h3>💬 Socials</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="Instagram">📸</a>
+                        <a href="#" class="social-icon" aria-label="TikTok">🎵</a>
+                        <a href="#" class="social-icon" aria-label="Pinterest">📌</a>
+                        <a href="#" class="social-icon" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-icon" aria-label="YouTube">▶️</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Map Placeholder -->
+        <div class="map-placeholder reveal" style="max-width:1100px;margin:3rem auto 0;">
+            <span class="map-icon">🗺️</span>
+            <span>Interactive Map Coming Soon — Find us in the Creative District, LA ☀️</span>
+        </div>
+    </section>
+
+    <!-- ═══════════ Footer ═══════════ -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h4>✨ Crafty Corner</h4>
+                <p style="color:var(--text-muted);font-size:0.9rem;margin-top:0.5rem;">
+                    Your go-to Gen Z stationery store. Making creativity aesthetic since 2024.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="contact.html">About & Contact</a>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <a href="shop.html">Notebooks</a>
+                <a href="shop.html">Pens</a>
+                <a href="shop.html">Stickers</a>
+                <a href="shop.html">DIY Kits</a>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <a href="#">Instagram</a>
+                <a href="#">TikTok</a>
+                <a href="#">Pinterest</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Crafty Corner. Made with 💜 and a lot of stickers.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
